@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "description": "fhEVM smart contracts for privacy-preserving trading",
   "scripts": {
+    "build": "hardhat compile",
     "compile": "hardhat compile",
     "test": "hardhat test",
     "deploy": "hardhat run scripts/deploy.ts --network zama_testnet",
